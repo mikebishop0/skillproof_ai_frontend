@@ -433,6 +433,72 @@
   color: var(--spai-slate);
 }
 
+.spai-auth .step-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: rgba(0, 88, 190, 0.12);
+  border: 1px solid rgba(0, 88, 190, 0.35);
+  color: var(--spai-verified);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.spai-auth .sub {
+  color: var(--spai-slate);
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+.spai-auth .sub strong {
+  color: var(--spai-white);
+  font-weight: 500;
+}
+
+.spai-auth .otp-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+.spai-auth .otp-row input {
+  width: 48px;
+  height: 56px;
+  text-align: center;
+  font-size: 20px;
+  background: var(--spai-ink-lighter);
+  border: 1px solid var(--spai-line);
+  border-radius: 8px;
+  color: var(--spai-white);
+}
+.spai-auth .otp-row input:focus {
+  outline: none;
+  border-color: var(--spai-verified);
+}
+
+.spai-auth .resend {
+  text-align: center;
+  font-size: 13px;
+  color: var(--spai-slate);
+  margin-top: 20px;
+}
+.spai-auth .resend a {
+  color: var(--spai-verified);
+  cursor: pointer;
+}
+
+.spai-auth .field .hint.err {
+  font-size: 12px;
+  color: var(--spai-danger);
+  margin-top: 6px;
+}
+
+.spai-auth .btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
 @media (max-width: 820px) {
   .spai-auth .page {
     grid-template-columns: 1fr;
