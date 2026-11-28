@@ -31,7 +31,7 @@ export default function ContactPage() {
           <div className="public-page-eyebrow">
             <MessageSquare size={14} /> Contact Us
           </div>
-          <h1>Get in Touch with SkillProof AI</h1>
+          <h1>Get in Touch with Zeputation</h1>
           <p>
             Have questions about skill verification, recruiter access, or custom team plans? Send us a message and our team will respond within 24 hours.
           </p>

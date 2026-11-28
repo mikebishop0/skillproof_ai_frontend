@@ -98,7 +98,7 @@ export default function FeaturesPage() {
             <h1>The Tech Behind The Truth</h1>
             <div className="feat-hero-subhead">Evidence Speaks Louder Than Buzzwords.</div>
             <p className="lede">
-              SkillProof AI goes beyond questionnaires. Our proprietary Multilayered Verification
+              Zeputation goes beyond questionnaires. Our proprietary Multilayered Verification
               engine analyzes real-world evidence code, video, and technical logic to provide an
               objective truth about expertise.
             </p>
@@ -213,7 +213,7 @@ export default function FeaturesPage() {
               Deep Code Analysis <span className="accent-line">(Logic &amp; Performance)</span>
             </h2>
             <p>
-              We don&apos;t just check if the code runs, we evaluate how it thinks. SkillProof AI
+              We don&apos;t just check if the code runs, we evaluate how it thinks. Zeputation
               analyzes the underlying architecture, efficiency, and security of every line
               written during the assessment.
             </p>

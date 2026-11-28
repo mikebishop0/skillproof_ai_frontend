@@ -13,13 +13,13 @@ const faqs = [
   },
   {
     category: 'Candidate',
-    q: 'Is SkillProof AI free for candidates?',
+    q: 'Is Zeputation free for candidates?',
     a: 'Yes, the Free Tier is free forever. It allows you to build a public profile, upload up to 3 projects, complete initial skill assessments, and earn public verified badges without entering a credit card.',
   },
   {
     category: 'Recruiter',
     q: 'How can recruiters verify candidate badges?',
-    a: 'Every badge issued by SkillProof AI includes a cryptographic link to the candidate’s public profile. Recruiters can inspect the actual evidence, including AI project code reviews, test scores, and architectural diagrams.',
+    a: 'Every badge issued by Zeputation includes a cryptographic link to the candidate’s public profile. Recruiters can inspect the actual evidence, including AI project code reviews, test scores, and architectural diagrams.',
   },
   {
     category: 'Candidate',
@@ -43,12 +43,12 @@ const faqs = [
   },
   {
     category: 'Candidate',
-    q: 'How does SkillProof AI prevent cheating or plagiarized code?',
+    q: 'How does Zeputation prevent cheating or plagiarized code?',
     a: 'We use multi-modal AST (Abstract Syntax Tree) analysis and similarity detection to verify code originality. Timed assessments also include proctoring signals to maintain evaluation integrity.',
   },
   {
     category: 'Recruiter',
-    q: 'How can companies integrate SkillProof AI into their existing ATS?',
+    q: 'How can companies integrate Zeputation into their existing ATS?',
     a: 'Enterprise accounts gain access to our REST API and webhooks, allowing seamless export of candidate skill scores and report links into platforms like Greenhouse, Lever, and Workday.',
   },
   {
@@ -87,7 +87,7 @@ export default function FAQPage() {
           <div className="public-page-eyebrow">
             <HelpCircle size={14} /> FREQUENTLY ASKED QUESTIONS
           </div>
-          <h1>About SkillProof AI, Answered</h1>
+          <h1>About Zeputation, Answered</h1>
           <p>
             Have a question about how our AI evaluation engine works or how to share your badges? Find clear answers below.
           </p>
@@ -184,7 +184,7 @@ export default function FAQPage() {
         >
           <h3 style={{ fontSize: '20px', marginTop: 0, marginBottom: '8px' }}>Have more questions?</h3>
           <p style={{ fontSize: '14px', color: '#64748b', marginBottom: '20px' }}>
-            We're here to help you get the most out of SkillProof AI.
+            We're here to help you get the most out of Zeputation.
           </p>
           <Link to="/contact" className="public-btn-primary">
             <MessageSquare size={16} /> Contact Support

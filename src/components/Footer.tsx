@@ -18,7 +18,7 @@ export default function Footer() {
         <div className="footer-grid">
           <div className="footer-brand">
             <div className="footer-logo">
-              <img src={logo} alt="SkillProof AI" className="logo-img" />
+              <img src={logo} alt="Zeputation" className="logo-img" />
             </div>
             <p>Turn skills into verifiable evidence with AI.</p>
             <div className="footer-social">
@@ -65,7 +65,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          &copy; {new Date().getFullYear()} SkillProof AI. All rights reserved.
+          &copy; {new Date().getFullYear()} Zeputation. All rights reserved.
         </div>
       </div>
     </footer>

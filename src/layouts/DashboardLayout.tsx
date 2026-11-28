@@ -79,7 +79,7 @@ export default function DashboardLayout({ roleLabel, navItems }: DashboardLayout
           <div className="dash-sidebar-header">
             {!collapsed && (
               <Link to="/" className="dash-logo">
-                <img src={logo} alt="SkillProof AI" className="logo-img" />
+                <img src={logo} alt="Zeputation" className="logo-img" />
               </Link>
             )}
             <button

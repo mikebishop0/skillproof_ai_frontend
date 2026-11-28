@@ -12,7 +12,7 @@ export default function BlogPage() {
       <div className="public-card-container">
         <div className="public-page-head">
           <div className="public-page-eyebrow">
-            <BookOpen size={14} /> SkillProof AI Blog
+            <BookOpen size={14} /> Zeputation Blog
           </div>
           <h1>Insights on AI, Hiring, and Skill Verification</h1>
           <p>

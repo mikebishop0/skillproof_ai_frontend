@@ -47,7 +47,7 @@ export default function PrivacyPolicyPage() {
               <Server size={20} style={{ color: 'var(--spai-verified)' }} /> 2. How We Use Your Data
             </h2>
             <p>
-              Your data is exclusively utilized to power the SkillProof AI evaluation engine, issue verifiable badges, optimize your candidate dashboard, and allow recruiters to review your proven competencies when you share your profile link.
+              Your data is exclusively utilized to power the Zeputation evaluation engine, issue verifiable badges, optimize your candidate dashboard, and allow recruiters to review your proven competencies when you share your profile link.
             </p>
           </div>
 

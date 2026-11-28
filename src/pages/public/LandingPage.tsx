@@ -34,7 +34,7 @@ export default function LandingPage() {
       <nav>
         <div className="wrap">
           <div className="logo">
-            <img src={logo} alt="SkillProof AI" className="logo-img" />
+            <img src={logo} alt="Zeputation" className="logo-img" />
           </div>
           <div className="nav-links">
             <Link to="/how-it-works" className="active">How it Works</Link>
@@ -111,7 +111,7 @@ export default function LandingPage() {
               guess so every hire becomes a bet.
             </p>
             <p>
-              SkillProof AI replaces the guesswork with a paper trail: real projects, AI-reviewed
+              Zeputation replaces the guesswork with a paper trail: real projects, AI-reviewed
               code, scored assessments, and badges that mean something because they&apos;re earned, not
               self-reported.
             </p>
@@ -157,7 +157,7 @@ export default function LandingPage() {
       <section id="engine">
         <div className="wrap">
           <div className="section-head" style={{ textAlign: 'center', margin: '0 auto 48px' }}>
-            <h2>The SkillProof AI Engine</h2>
+            <h2>The Zeputation Engine</h2>
             <p>We don&apos;t just look at code. We look at context, creativity, and critical thinking.</p>
           </div>
           <div className="engine-grid">

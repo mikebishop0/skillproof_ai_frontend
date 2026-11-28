@@ -70,7 +70,7 @@ const journeySteps = [
     title: 'Share one link',
     description: 'Your public profile is free to view — no login, no paywall. Recruiters see the evidence instantly.',
     type: 'link' as const,
-    link: 'skillproof.ai/p/jack-williams',
+    link: 'zeputation.ai/p/jack-williams',
   },
 ];
 
@@ -129,7 +129,7 @@ export default function HowItWorksPage() {
               Moving Beyond the Resume to <span className="accent-line">Verified Expertise.</span>
             </h1>
             <p className="lede">
-              SkillProof AI transforms self-reported claims into objective competency reports.
+              Zeputation transforms self-reported claims into objective competency reports.
               Using multimodal AI analysis, we verify technical depth, problem-solving, and
               soft skills through evidence.
             </p>
@@ -150,7 +150,7 @@ export default function HowItWorksPage() {
 
       <section className="how-compare">
         <div className="wrap">
-          <h2>Resume claim vs. SkillProof evidence</h2>
+          <h2>Resume claim vs. Zeputation evidence</h2>
           <div className="compare-grid">
             <div className="compare-card compare-card-old">
               <h3>Traditional resume</h3>
@@ -165,7 +165,7 @@ export default function HowItWorksPage() {
               </ul>
             </div>
             <div className="compare-card compare-card-new">
-              <h3>SkillProof AI profile</h3>
+              <h3>Zeputation profile</h3>
               <div className="compare-divider" />
               <ul>
                 {skillProofClaims.map((claim) => (
@@ -190,7 +190,7 @@ export default function HowItWorksPage() {
               From claim to <span className="journey-accent">verified proof</span>, in five steps.
             </h2>
             <p>
-              Every badge on SkillProof AI is backed by evidence a recruiter can actually inspect —
+              Every badge on Zeputation is backed by evidence a recruiter can actually inspect —
               here&apos;s exactly how it gets built.
             </p>
           </div>
@@ -274,7 +274,7 @@ export default function HowItWorksPage() {
       <section id="engine" className="how-engine">
         <div className="wrap">
           <div className="section-head" style={{ textAlign: 'center', margin: '0 auto 48px' }}>
-            <h2>The SkillProof AI Engine</h2>
+            <h2>The Zeputation Engine</h2>
             <p>We don&apos;t just look at code. We look at context, creativity, and critical thinking.</p>
           </div>
           <div className="engine-grid">
@@ -399,7 +399,7 @@ export default function HowItWorksPage() {
         <div className="wrap">
           <div className="cta-card">
             <h2>Ready to Verify Your Expertise?</h2>
-            <p>Join 50,000+ professionals who are proving their worth with SkillProof AI. Secure your career&apos;s future today.</p>
+            <p>Join 50,000+ professionals who are proving their worth with Zeputation. Secure your career&apos;s future today.</p>
             <div className="cta-actions">
               <Link to="/register" className="btn btn-cta-primary">Start Free Assessment</Link>
               <a href="#" className="btn btn-cta-ghost">Talk to Sales</a>

@@ -15,7 +15,7 @@ export default function CareersPage() {
       <div className="public-card-container">
         <div className="public-page-head">
           <div className="public-page-eyebrow">
-            <Briefcase size={14} /> Work at SkillProof AI
+            <Briefcase size={14} /> Work at Zeputation
           </div>
           <h1>Help Us Build the Future of Talent Verification</h1>
           <p>

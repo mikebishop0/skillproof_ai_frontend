@@ -61,7 +61,7 @@ export default function PublicProfilePage() {
       <nav>
         <div className="wrap">
           <div className="logo">
-            <img src={logo} alt="SkillProof AI" className="logo-img" />
+            <img src={logo} alt="Zeputation" className="logo-img" />
           </div>
           <div className="nav-links">
             <Link to="/">How it Works</Link>

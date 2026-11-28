@@ -28,7 +28,7 @@ export default function TermsOfServicePage() {
           <ul style={{ margin: 0, paddingLeft: '20px', fontSize: '14px', color: '#475569' }}>
             <li>Candidates must submit original, un-cheated code for assessment verification.</li>
             <li>Recruiters receive free profile browsing to evaluate candidate reports.</li>
-            <li>Zonopact retains all intellectual property rights to the SkillProof AI engine.</li>
+            <li>Zonopact retains all intellectual property rights to the Zeputation engine.</li>
           </ul>
         </div>
 
@@ -38,7 +38,7 @@ export default function TermsOfServicePage() {
               <UserCheck size={20} style={{ color: 'var(--spai-verified)' }} /> 1. Account Integrity & Acceptance
             </h2>
             <p>
-              By creating an account on Zonopact SkillProof AI, you agree to comply with all platform rules. You are responsible for safeguarding your login credentials and maintaining accurate profile details.
+              By creating an account on Zonopact Zeputation, you agree to comply with all platform rules. You are responsible for safeguarding your login credentials and maintaining accurate profile details.
             </p>
           </div>
 
@@ -56,7 +56,7 @@ export default function TermsOfServicePage() {
               <ShieldCheck size={20} style={{ color: 'var(--spai-verified)' }} /> 3. Service Guarantee & Disclaimers
             </h2>
             <p>
-              While SkillProof AI utilizes state-of-the-art multimodal evaluation rubrics, skill badges represent automated objective assessments and do not constitute a formal employment guarantee between candidates and recruiters.
+              While Zeputation utilizes state-of-the-art multimodal evaluation rubrics, skill badges represent automated objective assessments and do not constitute a formal employment guarantee between candidates and recruiters.
             </p>
           </div>
         </div>

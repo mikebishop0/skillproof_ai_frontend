@@ -93,7 +93,7 @@ export default function RecruiterSettings() {
             />
             <ToggleRow
               label="Product updates"
-              description="Occasional emails about new SkillProof AI features"
+              description="Occasional emails about new Zeputation features"
               value={productUpdates}
               onChange={setProductUpdates}
             />

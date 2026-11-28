@@ -124,7 +124,7 @@ export default function Settings() {
             />
             <ToggleRow
               label="Product updates"
-              description="Occasional emails about new SkillProof AI features"
+              description="Occasional emails about new Zeputation features"
               value={productUpdates}
               onChange={setProductUpdates}
             />
@@ -141,7 +141,7 @@ export default function Settings() {
             <p style={{ color: 'var(--spai-slate)', fontSize: 13, margin: '10px 0 16px' }}>
               {candidate.plan === 'free'
                 ? 'Upgrade for unlimited projects and AI career coaching.'
-                : 'Thanks for supporting SkillProof AI.'}
+                : 'Thanks for supporting Zeputation.'}
             </p>
             <Link to="/dashboard/billing" className="btn btn-ghost" style={{ width: '100%', justifyContent: 'center' }}>
               Manage billing

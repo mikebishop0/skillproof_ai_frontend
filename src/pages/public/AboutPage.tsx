@@ -40,7 +40,7 @@ export default function AboutPage() {
       <div className="public-card-container">
         <div className="public-page-head">
           <div className="public-page-eyebrow">
-            <Sparkles size={14} /> About Zonopact SkillProof AI
+            <Sparkles size={14} /> About Zonopact Zeputation
           </div>
           <h1>Turning Skills Into Verifiable Evidence</h1>
           <p>
@@ -60,7 +60,7 @@ export default function AboutPage() {
         >
           <img 
             src={bannerImg} 
-            alt="SkillProof AI Engine" 
+            alt="Zeputation Engine"
             style={{ width: '100%', height: '100%', objectFit: 'cover' }}
           />
         </div>
@@ -79,7 +79,7 @@ export default function AboutPage() {
         <div className="public-page-body">
           <h2 style={{ textAlign: 'center', marginBottom: '12px' }}>Our Mission & Values</h2>
           <p style={{ textAlign: 'center', maxWidth: '640px', margin: '0 auto 36px', color: '#64748b' }}>
-            Traditional resumes leave hiring managers guessing. SkillProof AI eliminates the guesswork with objective, evidence-backed proof.
+            Traditional resumes leave hiring managers guessing. Zeputation eliminates the guesswork with objective, evidence-backed proof.
           </p>
 
           <div className="public-grid-2">
@@ -111,7 +111,7 @@ export default function AboutPage() {
             <div style={{ flex: 1 }}>
               <h3 style={{ fontSize: '22px', marginTop: 0, marginBottom: '10px' }}>Ready to prove your skills?</h3>
               <p style={{ fontSize: '15px', color: '#475569', marginBottom: '20px' }}>
-                Join over 50,000 developers who use SkillProof AI to showcase real evidence to top tech recruiters.
+                Join over 50,000 developers who use Zeputation to showcase real evidence to top tech recruiters.
               </p>
               <Link to="/register" className="public-btn-primary">
                 Get Started Free <ArrowRight size={16} />

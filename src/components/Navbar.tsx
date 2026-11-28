@@ -32,7 +32,7 @@ export default function Navbar({ activePage = 'none' }: NavbarProps) {
       <div className="wrap nav-container">
         <div className="logo">
           <Link to="/">
-            <img src={logo} alt="SkillProof AI" className="logo-img" />
+            <img src={logo} alt="Zeputation" className="logo-img" />
           </Link>
         </div>
 

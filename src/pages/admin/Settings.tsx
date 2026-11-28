@@ -24,7 +24,7 @@ function ToggleRow({ label, description, value, onChange }: ToggleRowProps) {
 }
 
 export default function AdminSettings() {
-  const [siteName, setSiteName] = useState('SkillProof AI');
+  const [siteName, setSiteName] = useState('Zeputation');
   const [supportEmail, setSupportEmail] = useState('support@zonopact.com');
   const [allowSignups, setAllowSignups] = useState(true);
   const [maintenanceMode, setMaintenanceMode] = useState(false);
