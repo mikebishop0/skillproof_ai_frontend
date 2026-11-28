@@ -3,9 +3,9 @@
   --spai-ink-light: #f5f8fc;
   --spai-ink-lighter: #eaf1fb;
   --spai-paper: #e5eefb;
-  --spai-verified: #0058be;
-  --spai-verified-dim: #003f8a;
-  --spai-claim: #003f8a;
+  --spai-verified: #0043c5;
+  --spai-verified-dim: #021636;
+  --spai-claim: #021636;
   --spai-slate: #64748b;
   --spai-white: #0f172a;
   --spai-line: rgba(15, 23, 42, 0.1);
@@ -73,9 +73,9 @@
   border-color: var(--spai-verified);
 }
 .spai-how .btn-primary:hover {
-  background: #1a73d1;
+  background: #1f5fe0;
   transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(0, 88, 190, 0.28);
+  box-shadow: 0 10px 24px rgba(0, 67, 197, 0.28);
 }
 .spai-how .btn-ghost:hover {
   transform: translateY(-2px);
@@ -100,7 +100,7 @@
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--spai-verified);
-  background: rgba(0, 88, 190, 0.12);
+  background: rgba(0, 67, 197, 0.12);
   padding: 6px 14px;
   border-radius: 20px;
   margin-bottom: 20px;
@@ -175,7 +175,7 @@
   padding: 28px 30px;
 }
 .spai-how .compare-card-new {
-  border-color: rgba(0, 88, 190, 0.35);
+  border-color: rgba(0, 67, 197, 0.35);
 }
 .spai-how .compare-card h3 {
   font-size: 18px;
@@ -242,14 +242,14 @@
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #0058be;
+  color: #0043c5;
   margin-bottom: 18px;
 }
 .spai-how .journey-dot {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #0058be;
+  background: #0043c5;
 }
 .spai-how .journey-head h2 {
   font-size: 36px;
@@ -258,7 +258,7 @@
   margin-bottom: 16px;
 }
 .spai-how .journey-accent {
-  color: #0058be;
+  color: #0043c5;
   font-style: italic;
 }
 .spai-how .journey-head p {
@@ -550,7 +550,7 @@
   align-items: center;
   justify-content: center;
   margin-bottom: 18px;
-  background: rgba(0, 88, 190, 0.12);
+  background: rgba(0, 67, 197, 0.12);
   color: var(--spai-verified);
 }
 .spai-how .engine-card h3 {
@@ -599,7 +599,7 @@
 .spai-how .engine-mock-chart {
   height: 90px;
   border-radius: 8px;
-  background: rgba(0, 88, 190, 0.08);
+  background: rgba(0, 67, 197, 0.08);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -657,7 +657,7 @@
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: rgba(0, 88, 190, 0.15);
+  background: rgba(0, 67, 197, 0.15);
   color: var(--spai-verified);
   display: flex;
   align-items: center;
@@ -742,7 +742,7 @@
   width: 36px;
   height: 36px;
   border-radius: 10px;
-  background: rgba(0, 88, 190, 0.12);
+  background: rgba(0, 67, 197, 0.12);
   color: var(--spai-verified);
   display: flex;
   align-items: center;

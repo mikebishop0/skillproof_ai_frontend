@@ -52,17 +52,17 @@ export default function LandingPage() {
       <header className="hero">
         <div className="wrap hero-grid">
           <div>
-            <div className="eyebrow">Evidence-based hiring</div>
+            <div className="eyebrow">The Verified Professional Network</div>
             <h1>
-              Turn skills into <em>verifiable</em> evidence.
+              Don&apos;t Claim Your Reputation. <em>Earn It.</em>
             </h1>
             <p className="lede">
-              Stop listing what you claim to know. Upload real projects, pass AI-reviewed
-              assessments, and earn badges recruiters can actually trust no interview required
-              to prove you&apos;re for real.
+              Prove Your Skills. Build Your Reputation. Unlock Opportunities. Think of it as
+              your professional network, but every skill on your profile comes with real
+              evidence attached, not just a headline.
             </p>
             <div className="hero-actions">
-              <Link to="/register" className="btn btn-primary">Build your profile free</Link>
+              <Link to="/register" className="btn btn-primary">Create your profile free</Link>
               <a href="#recruiters" className="btn btn-ghost">I&apos;m hiring</a>
             </div>
             <div className="hero-note">Free forever for up to 3 projects. No credit card.</div>
@@ -107,13 +107,15 @@ export default function LandingPage() {
             </div>
             <p>
               Anyone can write <strong>&quot;AI engineering,&quot; &quot;DevOps,&quot; &quot;cloud architecture&quot;</strong> on
-              a resume. Recruiters have no reliable way to tell a genuine expert from a confident
-              guess so every hire becomes a bet.
+              a resume, or add a skill to their LinkedIn profile and collect a few endorsements
+              from friends. There&apos;s no reliable way to tell a genuine expert from a confident
+              guess, so trust is the first thing that gets lost.
             </p>
             <p>
-              Zeputation replaces the guesswork with a paper trail: real projects, AI-reviewed
-              code, scored assessments, and badges that mean something because they&apos;re earned, not
-              self-reported.
+              Zeputation is the network where your reputation is proof, not a profile headline:
+              real projects, AI-reviewed code, scored assessments, and badges that mean something
+              because they&apos;re earned, not self-reported or endorsed by a connection who never
+              saw you work.
             </p>
           </div>
           <div className="resume-mock">
@@ -137,8 +139,8 @@ export default function LandingPage() {
       <section id="features">
         <div className="wrap">
           <div className="section-head" style={{ textAlign: 'center', margin: '0 auto 48px' }}>
-            <h2>Powerful Features</h2>
-            <p>Everything you need to prove your skills and grow your career</p>
+            <h2>Everything your profile needs</h2>
+            <p>Build a network profile recruiters trust, backed by evidence instead of endorsements</p>
           </div>
           <div className="features-grid">
             {features.map((feature) => (

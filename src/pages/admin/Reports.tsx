@@ -34,7 +34,7 @@ export default function AdminReports() {
                   width: 38,
                   height: 38,
                   borderRadius: 10,
-                  background: 'rgba(0,88,190,0.1)',
+                  background: 'rgba(0,67,197,0.1)',
                   color: 'var(--spai-verified)',
                   display: 'flex',
                   alignItems: 'center',

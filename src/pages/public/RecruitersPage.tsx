@@ -195,7 +195,7 @@ export default function RecruitersPage() {
                 <svg className="map-network" viewBox="0 0 400 220" preserveAspectRatio="none">
                   <defs>
                     <pattern id="mapDots" width="16" height="16" patternUnits="userSpaceOnUse">
-                      <circle cx="1.5" cy="1.5" r="1.5" fill="rgba(0,88,190,0.14)" />
+                      <circle cx="1.5" cy="1.5" r="1.5" fill="rgba(0,67,197,0.14)" />
                     </pattern>
                   </defs>
                   <rect width="400" height="220" fill="url(#mapDots)" />

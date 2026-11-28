@@ -51,7 +51,7 @@ export default function RecruiterAIReports() {
                   gap: 5,
                   fontSize: 13,
                   color: 'var(--spai-verified)',
-                  background: 'rgba(0,88,190,0.1)',
+                  background: 'rgba(0,67,197,0.1)',
                   padding: '4px 10px',
                   borderRadius: 12,
                 }}

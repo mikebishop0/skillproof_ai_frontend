@@ -82,7 +82,7 @@ export default function CompanyProfile() {
               width: 52,
               height: 52,
               borderRadius: 14,
-              background: 'rgba(0,88,190,0.12)',
+              background: 'rgba(0,67,197,0.12)',
               color: 'var(--spai-verified)',
               display: 'flex',
               alignItems: 'center',

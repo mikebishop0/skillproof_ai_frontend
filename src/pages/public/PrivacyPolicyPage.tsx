@@ -15,8 +15,8 @@ export default function PrivacyPolicyPage() {
         {/* Key Highlights Callout */}
         <div 
           style={{ 
-            background: 'rgba(0, 88, 190, 0.04)', 
-            border: '1px solid rgba(0, 88, 190, 0.15)', 
+            background: 'rgba(0, 67, 197, 0.04)', 
+            border: '1px solid rgba(0, 67, 197, 0.15)', 
             borderRadius: '14px', 
             padding: '24px 28px', 
             marginBottom: '40px' 

@@ -99,13 +99,13 @@ export default function AboutPage() {
           <div 
             style={{ 
               marginTop: '56px', 
-              background: 'linear-gradient(135deg, rgba(0,88,190,0.06) 0%, rgba(0,63,138,0.02) 100%)', 
+              background: 'linear-gradient(135deg, rgba(0,67,197,0.06) 0%, rgba(0,22,54,0.02) 100%)', 
               borderRadius: '16px', 
               padding: '36px', 
               display: 'flex', 
               alignItems: 'center', 
               gap: '32px',
-              border: '1px solid rgba(0,88,190,0.15)'
+              border: '1px solid rgba(0,67,197,0.15)'
             }}
           >
             <div style={{ flex: 1 }}>

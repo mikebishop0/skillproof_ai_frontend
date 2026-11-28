@@ -24,7 +24,7 @@ export default function TeamDashboard() {
           style={{
             fontSize: 12,
             color: 'var(--spai-verified)',
-            background: 'rgba(0,88,190,0.12)',
+            background: 'rgba(0,67,197,0.12)',
             padding: '5px 12px',
             borderRadius: 12,
           }}

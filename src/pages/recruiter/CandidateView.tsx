@@ -101,7 +101,7 @@ export default function CandidateView() {
             type="button"
             className="btn btn-ghost"
             onClick={() => toggle(candidate.id)}
-            style={isCandShortlisted ? { color: 'var(--spai-verified)', borderColor: 'rgba(0,88,190,0.35)' } : undefined}
+            style={isCandShortlisted ? { color: 'var(--spai-verified)', borderColor: 'rgba(0,67,197,0.35)' } : undefined}
           >
             <Star size={14} fill={isCandShortlisted ? 'currentColor' : 'none'} />
             {isCandShortlisted ? 'Shortlisted' : 'Shortlist'}
@@ -110,7 +110,7 @@ export default function CandidateView() {
             type="button"
             className="btn btn-ghost"
             onClick={() => toggleSaved(candidate.id)}
-            style={isCandSaved ? { color: 'var(--spai-verified)', borderColor: 'rgba(0,88,190,0.35)' } : undefined}
+            style={isCandSaved ? { color: 'var(--spai-verified)', borderColor: 'rgba(0,67,197,0.35)' } : undefined}
           >
             <Bookmark size={14} fill={isCandSaved ? 'currentColor' : 'none'} />
             {isCandSaved ? 'Saved' : 'Save profile'}
@@ -182,8 +182,8 @@ export default function CandidateView() {
                     width: 40,
                     height: 40,
                     borderRadius: '50%',
-                    background: 'rgba(0,88,190,0.12)',
-                    border: '1px solid rgba(0,88,190,0.35)',
+                    background: 'rgba(0,67,197,0.12)',
+                    border: '1px solid rgba(0,67,197,0.35)',
                     color: 'var(--spai-verified)',
                     display: 'flex',
                     alignItems: 'center',

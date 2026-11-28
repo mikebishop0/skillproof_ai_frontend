@@ -3,9 +3,9 @@
   --spai-ink-light: #f5f8fc;
   --spai-ink-lighter: #eaf1fb;
   --spai-paper: #e5eefb;
-  --spai-verified: #0058be;
-  --spai-verified-dim: #003f8a;
-  --spai-claim: #003f8a;
+  --spai-verified: #0043c5;
+  --spai-verified-dim: #021636;
+  --spai-claim: #021636;
   --spai-slate: #64748b;
   --spai-white: #0f172a;
   --spai-line: rgba(15, 23, 42, 0.1);
@@ -313,9 +313,9 @@
   border-color: var(--spai-verified);
 }
 .spai-dashboard .btn-primary:hover {
-  background: #1a73d1;
+  background: #1f5fe0;
   transform: translateY(-1px);
-  box-shadow: 0 8px 18px rgba(0, 88, 190, 0.22);
+  box-shadow: 0 8px 18px rgba(0, 67, 197, 0.22);
 }
 .spai-dashboard .btn-danger {
   color: var(--spai-danger);
@@ -434,7 +434,7 @@
   flex-shrink: 0;
 }
 .spai-dashboard .toggle.on {
-  background: rgba(0, 88, 190, 0.25);
+  background: rgba(0, 67, 197, 0.25);
   border-color: var(--spai-verified);
 }
 .spai-dashboard .toggle-dot {
@@ -503,7 +503,7 @@
 .spai-dashboard .candidate-shell .card:hover,
 .spai-dashboard .recruiter-shell .card:hover,
 .spai-dashboard .admin-shell .card:hover {
-  border-color: rgba(0, 88, 190, .2);
+  border-color: rgba(0, 67, 197, .2);
 }
 .spai-dashboard .candidate-shell .grid-2 > .card,
 .spai-dashboard .candidate-shell .grid-3 > .card,
@@ -561,7 +561,7 @@
 .spai-dashboard .recruiter-shell .btn-ghost:hover,
 .spai-dashboard .admin-shell .btn-ghost:hover {
   color: var(--spai-verified);
-  border-color: rgba(0, 88, 190, .35);
+  border-color: rgba(0, 67, 197, .35);
   background: #f5f9ff;
 }
 .spai-dashboard .candidate-shell .field input,
@@ -585,7 +585,7 @@
 .spai-dashboard .admin-shell .field input:focus,
 .spai-dashboard .admin-shell .field textarea:focus,
 .spai-dashboard .admin-shell .field select:focus {
-  box-shadow: 0 0 0 3px rgba(0, 88, 190, .1);
+  box-shadow: 0 0 0 3px rgba(0, 67, 197, .1);
 }
 .spai-dashboard .candidate-shell .field label,
 .spai-dashboard .recruiter-shell .field label,
@@ -663,14 +663,14 @@
 .spai-dashboard .candidate-shell input[type='file'] { width: 100%; border: 1px dashed #a9c5e9; background: #f7fbff; border-radius: 10px; padding: 12px; color: var(--spai-slate); }
 .spai-dashboard .candidate-shell input[type='file']::file-selector-button { border: 0; color: var(--spai-verified); background: #e3efff; border-radius: 6px; padding: 6px 10px; margin-right: 10px; font-weight: 600; cursor: pointer; }
 .spai-dashboard .candidate-shell .grid-3 > button.card { background: #fff; font-family: inherit; }
-.spai-dashboard .candidate-shell .grid-3 > button.card:focus-visible { outline: 3px solid rgba(0, 88, 190, .2); outline-offset: 2px; }
-.spai-dashboard .candidate-shell .card [style*='font-size: 44px'] { text-shadow: 0 8px 18px rgba(0, 88, 190, .13); }
-.spai-dashboard .candidate-shell .card [style*='font-size: 32px'] { text-shadow: 0 6px 14px rgba(0, 88, 190, .1); }
+.spai-dashboard .candidate-shell .grid-3 > button.card:focus-visible { outline: 3px solid rgba(0, 67, 197, .2); outline-offset: 2px; }
+.spai-dashboard .candidate-shell .card [style*='font-size: 44px'] { text-shadow: 0 8px 18px rgba(0, 67, 197, .13); }
+.spai-dashboard .candidate-shell .card [style*='font-size: 32px'] { text-shadow: 0 6px 14px rgba(0, 67, 197, .1); }
 
 /* Settings page layout */
 .spai-dashboard .settings-layout { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(260px, .78fr); gap: 22px; align-items: start; }
 .spai-dashboard .settings-side-card { text-align: left; }
-.spai-dashboard .settings-side-icon { width: 40px; height: 40px; border-radius: 11px; background: rgba(0, 88, 190, 0.1); color: var(--spai-verified); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
+.spai-dashboard .settings-side-icon { width: 40px; height: 40px; border-radius: 11px; background: rgba(0, 67, 197, 0.1); color: var(--spai-verified); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
 .spai-dashboard .settings-side-value { font-family: 'Fraunces', serif; font-size: 26px; font-weight: 600; }
 .spai-dashboard .settings-danger-card { border-color: rgba(217, 107, 92, 0.35); }
 .spai-dashboard .settings-danger-icon { background: rgba(217, 107, 92, 0.12); color: var(--spai-danger); }
@@ -720,7 +720,7 @@
 .spai-dashboard .review-score { color: var(--spai-verified); font-weight: 600; }
 .spai-dashboard .candidate-next-card { background: linear-gradient(145deg, #f5f9ff, #edf4fd); }
 .spai-dashboard .candidate-next-card > p { color: var(--spai-slate); font-size: 13.5px; line-height: 1.55; margin: 11px 0 17px; max-width: 360px; }
-.spai-dashboard .next-assessment { display: flex; align-items: center; gap: 12px; background: #fff; border: 1px solid rgba(0, 88, 190, .12); border-radius: 10px; padding: 11px; margin-bottom: 17px; }
+.spai-dashboard .next-assessment { display: flex; align-items: center; gap: 12px; background: #fff; border: 1px solid rgba(0, 67, 197, .12); border-radius: 10px; padding: 11px; margin-bottom: 17px; }
 .spai-dashboard .next-icon, .spai-dashboard .share-icon { width: 38px; height: 38px; flex: 0 0 38px; display: grid; place-items: center; border-radius: 10px; background: #e4efff; color: var(--spai-verified); }
 .spai-dashboard .next-assessment strong { display: block; color: var(--spai-white); font-size: 13px; line-height: 1.3; }
 .spai-dashboard .next-assessment span { display: flex; align-items: center; gap: 4px; color: var(--spai-slate); font-size: 11.5px; margin-top: 4px; }
@@ -782,7 +782,7 @@
 .spai-dashboard .badges-summary-mark { margin-left: auto; display: grid; place-items: center; color: #0764cf; width: 50px; height: 50px; border-radius: 14px; background: #dcecff; }
 .spai-dashboard .badges-grid { margin-bottom: 22px; }
 .spai-dashboard .badge-choice { cursor: pointer; text-align: left; padding: 22px !important; border: 1px solid #dfe7f0 !important; background: #fff; }
-.spai-dashboard .badge-choice.selected { border: 1.5px solid var(--spai-verified) !important; background: linear-gradient(145deg, #fff, #eff6ff); box-shadow: 0 12px 26px rgba(0, 88, 190, .1); }
+.spai-dashboard .badge-choice.selected { border: 1.5px solid var(--spai-verified) !important; background: linear-gradient(145deg, #fff, #eff6ff); box-shadow: 0 12px 26px rgba(0, 67, 197, .1); }
 .spai-dashboard .badge-choice-icon { width: 46px; height: 46px; display: grid; place-items: center; margin-bottom: 16px; color: var(--spai-verified); background: #e2efff; border: 1px solid #9ec5fa; border-radius: 14px; }
 .spai-dashboard .badge-choice h3 { font-family: 'Fraunces', serif; font-size: 17px !important; margin: 6px 0 5px; }
 .spai-dashboard .badge-choice .mono { color: var(--spai-slate); font-size: 11.5px; }

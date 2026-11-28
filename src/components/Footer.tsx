@@ -20,7 +20,7 @@ export default function Footer() {
             <div className="footer-logo">
               <img src={logo} alt="Zeputation" className="logo-img" />
             </div>
-            <p>Turn skills into verifiable evidence with AI.</p>
+            <p>Don&apos;t claim your reputation. Earn it.</p>
             <div className="footer-social">
               <a href="#" aria-label="Twitter"><Share2 size={15} /></a>
               <a href="#" aria-label="LinkedIn"><MessageCircle size={15} /></a>

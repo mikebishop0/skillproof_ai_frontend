@@ -55,7 +55,7 @@ export default function Billing() {
             style={{
               fontSize: 12,
               color: 'var(--spai-claim)',
-              background: 'rgba(0,63,138,0.12)',
+              background: 'rgba(0,22,54,0.12)',
               padding: '5px 12px',
               borderRadius: 12,
             }}

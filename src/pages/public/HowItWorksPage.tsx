@@ -77,24 +77,24 @@ const journeySteps = [
 const hiringPoints = [
   {
     icon: Percent,
-    title: 'Reduce Time-to-Hire by 60%',
-    description: 'Skip the initial technical screening. Only interview candidates whose skills are already proven by our engine.',
+    title: 'Skip the guesswork screening',
+    description: 'Only talk to people on the network whose skills are already proven, not just claimed.',
   },
   {
     icon: Scale,
-    title: 'Eliminate Hiring Bias',
-    description: 'Objective data levels the playing field, ensuring you find the best talent regardless of pedigree or background.',
+    title: 'A fairer first impression',
+    description: 'Objective evidence levels the playing field, so the best talent gets noticed regardless of pedigree or background.',
   },
   {
     icon: PiggyBank,
-    title: 'Cut Cost-per-Hire',
-    description: 'Reduce the burden on your engineering team by outsourcing the deep technical verification to AI.',
+    title: 'Less time, better matches',
+    description: 'Spend your time on conversations with people whose work you can already see, not resumes you have to take on faith.',
   },
 ];
 
 const resumeClaims = [
   'Self-reported skill level',
-  'No way to verify claims',
+  'Endorsements from connections who never saw you work',
   'Same bullet points as everyone else',
   'Recruiter has to just trust it',
 ];
@@ -123,18 +123,18 @@ export default function HowItWorksPage() {
         <div className="wrap how-hero-grid">
           <div>
             <div className="eyebrow">
-              <Sparkles size={13} /> AI-Powered Verification
+              <Sparkles size={13} /> The Verified Professional Network
             </div>
             <h1>
-              Moving Beyond the Resume to <span className="accent-line">Verified Expertise.</span>
+              Don&apos;t Claim Your Reputation. <span className="accent-line">Earn It.</span>
             </h1>
             <p className="lede">
-              Zeputation transforms self-reported claims into objective competency reports.
-              Using multimodal AI analysis, we verify technical depth, problem-solving, and
-              soft skills through evidence.
+              Prove your skills. Build your reputation. Unlock opportunities. Think of it as
+              your professional network, but every skill on your profile comes with real,
+              AI-reviewed evidence attached, not just a headline and a few endorsements.
             </p>
             <div className="hero-actions">
-              <a href="#engine" className="btn btn-primary">Explore the Engine</a>
+              <a href="#engine" className="btn btn-primary">See how it works</a>
               <a href="#" className="btn btn-ghost">
                 <Play size={15} /> Watch Demo
               </a>
@@ -150,10 +150,10 @@ export default function HowItWorksPage() {
 
       <section className="how-compare">
         <div className="wrap">
-          <h2>Resume claim vs. Zeputation evidence</h2>
+          <h2>Resume &amp; LinkedIn profile vs. Zeputation evidence</h2>
           <div className="compare-grid">
             <div className="compare-card compare-card-old">
-              <h3>Traditional resume</h3>
+              <h3>Resume &amp; LinkedIn profile</h3>
               <div className="compare-divider" />
               <ul>
                 {resumeClaims.map((claim) => (
@@ -305,10 +305,10 @@ export default function HowItWorksPage() {
               <div className="engine-icon">
                 <Fingerprint size={22} />
               </div>
-              <h3>Advanced Anti-Fraud</h3>
+              <h3>It's Really Your Work</h3>
               <p>
-                We ensure the work belongs to the person claiming it. Biometric monitoring and
-                code-style fingerprinting maintain the highest trust levels.
+                Code-style fingerprinting checks that the project on your profile is actually
+                yours, so every connection who looks at it can trust what they see.
               </p>
               <div className="globe-frame">
                 <img src={antiFraudImg} alt="AI-powered anti-fraud monitoring" />
@@ -376,8 +376,8 @@ export default function HowItWorksPage() {
             <img src={hiringImg} alt="AI-verified identity and evidence matching" className="hiring-img" />
           </div>
           <div>
-            <h2>Evidence-Based Hiring</h2>
-            <p>Stop gambling on interviews. Start hiring with the confidence of verified evidence.</p>
+            <h2>Finding People on the Network</h2>
+            <p>Stop gambling on interviews. Find candidates through the confidence of verified evidence.</p>
             <ul className="hiring-list">
               {hiringPoints.map((point) => (
                 <li key={point.title}>
@@ -398,11 +398,11 @@ export default function HowItWorksPage() {
       <section className="how-cta">
         <div className="wrap">
           <div className="cta-card">
-            <h2>Ready to Verify Your Expertise?</h2>
-            <p>Join 50,000+ professionals who are proving their worth with Zeputation. Secure your career&apos;s future today.</p>
+            <h2>Ready to Earn Your Reputation?</h2>
+            <p>Join 50,000+ professionals building their reputation on Zeputation. Your network starts today.</p>
             <div className="cta-actions">
-              <Link to="/register" className="btn btn-cta-primary">Start Free Assessment</Link>
-              <a href="#" className="btn btn-cta-ghost">Talk to Sales</a>
+              <Link to="/register" className="btn btn-cta-primary">Create your profile free</Link>
+              <Link to="/recruiters" className="btn btn-cta-ghost">I&apos;m hiring</Link>
             </div>
           </div>
         </div>

@@ -151,7 +151,7 @@ export default function AdminAssessments() {
   const statusColor = (status: AssessmentDto['status']) =>
     status === 'PUBLISHED' ? 'var(--spai-verified)' : status === 'ARCHIVED' ? 'var(--spai-danger)' : 'var(--spai-slate)';
   const statusBg = (status: AssessmentDto['status']) =>
-    status === 'PUBLISHED' ? 'rgba(0,88,190,0.12)' : 'var(--spai-ink-lighter)';
+    status === 'PUBLISHED' ? 'rgba(0,67,197,0.12)' : 'var(--spai-ink-lighter)';
 
   if (loading) {
     return <div style={{ padding: 24, textAlign: 'center', color: 'var(--spai-slate)' }}>Loading assessments...</div>;

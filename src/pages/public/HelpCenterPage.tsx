@@ -131,11 +131,11 @@ export default function HelpCenterPage() {
           {/* Contact Support Box */}
           <div 
             style={{ 
-              background: 'linear-gradient(135deg, rgba(0,88,190,0.06) 0%, rgba(0,63,138,0.02) 100%)', 
+              background: 'linear-gradient(135deg, rgba(0,67,197,0.06) 0%, rgba(0,22,54,0.02) 100%)', 
               borderRadius: '16px', 
               padding: '32px', 
               textAlign: 'center',
-              border: '1px solid rgba(0,88,190,0.15)'
+              border: '1px solid rgba(0,67,197,0.15)'
             }}
           >
             <div className="public-icon-badge" style={{ margin: '0 auto 16px' }}>

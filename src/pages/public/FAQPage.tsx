@@ -175,11 +175,11 @@ export default function FAQPage() {
         <div 
           style={{ 
             marginTop: '56px', 
-            background: 'linear-gradient(135deg, rgba(0,88,190,0.06) 0%, rgba(0,63,138,0.02) 100%)', 
+            background: 'linear-gradient(135deg, rgba(0,67,197,0.06) 0%, rgba(0,22,54,0.02) 100%)', 
             borderRadius: '16px', 
             padding: '32px', 
             textAlign: 'center',
-            border: '1px solid rgba(0,88,190,0.15)'
+            border: '1px solid rgba(0,67,197,0.15)'
           }}
         >
           <h3 style={{ fontSize: '20px', marginTop: 0, marginBottom: '8px' }}>Have more questions?</h3>

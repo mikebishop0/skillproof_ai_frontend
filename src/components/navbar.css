@@ -43,7 +43,7 @@
 }
 
 .spai-public-nav .nav-links a.active {
-  color: #0058be !important;
+  color: #0043c5 !important;
 }
 
 /* CTA buttons styling */
@@ -81,15 +81,15 @@
 }
 
 .spai-public-nav .btn-primary {
-  background: #0058be !important;
+  background: #0043c5 !important;
   color: #ffffff !important;
-  border: 1px solid #0058be !important;
+  border: 1px solid #0043c5 !important;
 }
 
 .spai-public-nav .btn-primary:hover {
-  background: #1a73d1 !important;
+  background: #1f5fe0 !important;
   transform: translateY(-2px) !important;
-  box-shadow: 0 10px 24px rgba(0, 88, 190, 0.28) !important;
+  box-shadow: 0 10px 24px rgba(0, 67, 197, 0.28) !important;
 }
 
 /* Mobile Toggle Hamburger styling */
@@ -155,7 +155,7 @@
 
 .spai-public-nav .mobile-nav-links a:hover,
 .spai-public-nav .mobile-nav-links a.active {
-  color: #0058be !important;
+  color: #0043c5 !important;
   padding-left: 6px !important;
 }
 

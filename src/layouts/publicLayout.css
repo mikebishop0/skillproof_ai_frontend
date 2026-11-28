@@ -104,11 +104,11 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--spai-verified);
-  background: rgba(0, 88, 190, 0.08);
+  background: rgba(0, 67, 197, 0.08);
   padding: 6px 16px;
   border-radius: 30px;
   margin-bottom: 18px;
-  border: 1px solid rgba(0, 88, 190, 0.15);
+  border: 1px solid rgba(0, 67, 197, 0.15);
 }
 
 .public-page-head h1 {
@@ -186,8 +186,8 @@
 
 .public-feature-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(0, 88, 190, 0.3);
-  box-shadow: 0 16px 32px rgba(0, 88, 190, 0.08);
+  border-color: rgba(0, 67, 197, 0.3);
+  box-shadow: 0 16px 32px rgba(0, 67, 197, 0.08);
 }
 
 .public-icon-badge {
@@ -197,10 +197,10 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, rgba(0, 88, 190, 0.12) 0%, rgba(0, 88, 190, 0.04) 100%);
+  background: linear-gradient(135deg, rgba(0, 67, 197, 0.12) 0%, rgba(0, 67, 197, 0.04) 100%);
   color: var(--spai-verified);
   margin-bottom: 18px;
-  border: 1px solid rgba(0, 88, 190, 0.15);
+  border: 1px solid rgba(0, 67, 197, 0.15);
 }
 
 /* Form Styling */
@@ -243,11 +243,11 @@
 .public-form-group select:focus {
   border-color: var(--spai-verified);
   background: #ffffff;
-  box-shadow: 0 0 0 4px rgba(0, 88, 190, 0.1);
+  box-shadow: 0 0 0 4px rgba(0, 67, 197, 0.1);
 }
 
 .public-btn-primary {
-  background: linear-gradient(135deg, #0058be 0%, #003f8a 100%);
+  background: linear-gradient(135deg, #0043c5 0%, #021636 100%);
   color: #ffffff;
   font-weight: 600;
   font-size: 15px;
@@ -260,12 +260,12 @@
   justify-content: center;
   gap: 8px;
   transition: all 0.2s ease;
-  box-shadow: 0 4px 14px rgba(0, 88, 190, 0.25);
+  box-shadow: 0 4px 14px rgba(0, 67, 197, 0.25);
 }
 
 .public-btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 88, 190, 0.35);
+  box-shadow: 0 6px 20px rgba(0, 67, 197, 0.35);
   background: linear-gradient(135deg, #0066dc 0%, #00479e 100%);
 }
 
@@ -291,12 +291,12 @@
 }
 
 .faq-accordion-item:hover {
-  border-color: rgba(0, 88, 190, 0.3);
+  border-color: rgba(0, 67, 197, 0.3);
 }
 
 .faq-accordion-item.open {
   border-color: var(--spai-verified);
-  box-shadow: 0 8px 24px rgba(0, 88, 190, 0.08);
+  box-shadow: 0 8px 24px rgba(0, 67, 197, 0.08);
 }
 
 .faq-accordion-header {
@@ -352,7 +352,7 @@
 
 .public-search-bar input:focus {
   border-color: var(--spai-verified);
-  box-shadow: 0 0 0 4px rgba(0, 88, 190, 0.12);
+  box-shadow: 0 0 0 4px rgba(0, 67, 197, 0.12);
 }
 
 .public-search-icon {
